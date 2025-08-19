@@ -1,0 +1,29 @@
+# model parameters
+name: "cnn"
+in_channels: 1
+out_channels: 10
+conv_channels: [8, 16, 32]
+kernel_size: 3
+
+# dataloader
+batch_size: 64
+num_workers: 4
+dataset_name: "mnist"
+dataset_root: "../data/mnist"
+
+# optimizer
+optimizer_name: "adam"
+lr: 1e-3
+weight_decay: 1e-4
+
+# loss_fn
+loss_name: "ce"
+
+# checkpoint
+ckpt_dir: "../checkpoints"
+ckpt_epochs: 50
+
+# training
+epochs: 50
+seed: 42
+

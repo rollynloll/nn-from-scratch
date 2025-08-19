@@ -1,0 +1,17 @@
+name: nnfs
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - matplotlib
+  - ipykernel
+  - pytest
+  - jupyter
+  - scikit-learn
+  - torch
+  - tqdm
+  - torchvision
+  - pip     # ✅ pip은 반드시 conda로 설치
